@@ -51,9 +51,9 @@ button{
     border: 1px rgb(218, 216, 216) solid;
     margin-top: 10px;
     background-color: rgb(218, 216, 216);
+    font-size: 15px;
 }
 #para1 a{
-    padding-left: 30px;
     color: black;
 }
 .name-text{
@@ -88,9 +88,6 @@ button{
     display: flex;
     align-items: center;
 }
-.commend-container p{
-    margin-right: 15px;
-}
 .booking{
     margin-left: 155px;
 }
@@ -109,11 +106,9 @@ button{
     display: flex;
     align-items: center;
 }
-.commend-container2 p{
-    margin-right: 10px;
-}
+
 .booking2{
-    margin-left: 155px;
+    margin-left: 140px;
 }
 .booking2 svg{
     margin-left: 20px;
